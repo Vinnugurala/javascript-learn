@@ -1,0 +1,74 @@
+h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-shadow: 2px 2px 4px rgb(255, 255, 255);
+    margin-bottom: 40px;
+}
+
+
+body{
+    background-color:#FFD372;
+    margin: 10px;
+    height: 100vh;
+    border: 1px solid  rgb(19, 15, 15);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.submit{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.submit section{
+    
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+.detector{
+    border: 1px solid rgb(19, 15, 15);
+    border-radius: 10px;
+    padding: 30px;
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    
+}
+.character-label{
+    font-size: 25px;
+    font-weight: 700;
+    color: rgb(40, 28, 8);
+    letter-spacing: 0.5px;
+}
+.Answer-label{
+    font-size: 25px;
+    font-weight: 700;
+    color: rgb(40, 28, 8);
+    letter-spacing: 0.5px;
+}
+
+button{
+    background-color: #2b6cb0;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+button:hover{
+    background-color: #245a93;
+}
+
+.answer-text{
+    margin: 0;
+    min-height: 24px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+}
